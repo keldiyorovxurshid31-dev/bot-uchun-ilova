@@ -1,0 +1,6 @@
+{
+  "name": "LIFE APP",
+  "description": "A modern dark-first daily utility workspace featuring reminders, randomizers, password generation, curated statuses, AI translation, and personalized settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
